@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="finaltask_v10.client/finaltask_v10.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="FinalTask_v10.Server/FinalTask_v10.Server.csproj" />
+</Solution>
