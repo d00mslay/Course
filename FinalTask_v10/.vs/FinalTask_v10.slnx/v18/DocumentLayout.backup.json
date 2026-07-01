@@ -3,40 +3,56 @@
   "WorkspaceRootPath": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.server\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|solutionrelative:finaltask_v10.server\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{906104B6-7080-FF2D-1F61-D6E7110E4296}|finaltask_v10.client\\finaltask_v10.client.esproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.client\\src\\components\\selector.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{906104B6-7080-FF2D-1F61-D6E7110E4296}|finaltask_v10.client\\finaltask_v10.client.esproj|solutionrelative:finaltask_v10.client\\src\\components\\selector.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.server\\controllers\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|solutionrelative:finaltask_v10.server\\controllers\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.server\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|solutionrelative:finaltask_v10.server\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.server\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|solutionrelative:finaltask_v10.server\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.server\\controllers\\plancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|solutionrelative:finaltask_v10.server\\controllers\\plancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.server\\configurators\\planconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|solutionrelative:finaltask_v10.server\\configurators\\planconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.server\\configurators\\taskconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|solutionrelative:finaltask_v10.server\\configurators\\taskconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{906104B6-7080-FF2D-1F61-D6E7110E4296}|finaltask_v10.client\\finaltask_v10.client.esproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.client\\vite.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{906104B6-7080-FF2D-1F61-D6E7110E4296}|finaltask_v10.client\\finaltask_v10.client.esproj|solutionrelative:finaltask_v10.client\\vite.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+      "AbsoluteMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.server\\configurators\\projectconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|solutionrelative:finaltask_v10.server\\configurators\\projectconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.server\\projectmanagmentcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|solutionrelative:finaltask_v10.server\\projectmanagmentcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{906104B6-7080-FF2D-1F61-D6E7110E4296}|finaltask_v10.client\\finaltask_v10.client.esproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.client\\src\\components\\selector.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{906104B6-7080-FF2D-1F61-D6E7110E4296}|finaltask_v10.client\\finaltask_v10.client.esproj|solutionrelative:finaltask_v10.client\\src\\components\\selector.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.server\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|solutionrelative:finaltask_v10.server\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.server\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|solutionrelative:finaltask_v10.server\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.server\\controllers\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|solutionrelative:finaltask_v10.server\\controllers\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|solutionrelative:finaltask_v10.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|solutionrelative:finaltask_v10.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.server\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|solutionrelative:finaltask_v10.server\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.server\\schemas\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|solutionrelative:finaltask_v10.server\\schemas\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{906104B6-7080-FF2D-1F61-D6E7110E4296}|finaltask_v10.client\\finaltask_v10.client.esproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.client\\vite.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{906104B6-7080-FF2D-1F61-D6E7110E4296}|finaltask_v10.client\\finaltask_v10.client.esproj|solutionrelative:finaltask_v10.client\\vite.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.server\\schemas\\plan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -51,24 +67,8 @@
       "RelativeMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|solutionrelative:finaltask_v10.server\\schemas\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.server\\configurators\\planconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|solutionrelative:finaltask_v10.server\\configurators\\planconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{906104B6-7080-FF2D-1F61-D6E7110E4296}|finaltask_v10.client\\finaltask_v10.client.esproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.client\\src\\app.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{906104B6-7080-FF2D-1F61-D6E7110E4296}|finaltask_v10.client\\finaltask_v10.client.esproj|solutionrelative:finaltask_v10.client\\src\\app.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.server\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|solutionrelative:finaltask_v10.server\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|solutionrelative:finaltask_v10.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.server\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|solutionrelative:finaltask_v10.server\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2E35042D-CD8D-FBD8-B3E3-92496FAD631D}|FinalTask_v10.Server\\FinalTask_v10.Server.csproj|e:\\university\\3_course\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\finaltask_v10\\finaltask_v10.server\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
@@ -82,37 +82,114 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 3,
+              "Title": "ProjectConfiguration.cs",
+              "DocumentMoniker": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Configurators\\ProjectConfiguration.cs",
+              "RelativeDocumentMoniker": "FinalTask_v10.Server\\Configurators\\ProjectConfiguration.cs",
+              "ToolTip": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Configurators\\ProjectConfiguration.cs",
+              "RelativeToolTip": "FinalTask_v10.Server\\Configurators\\ProjectConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T15:27:27.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "TaskConfiguration.cs",
               "DocumentMoniker": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Configurators\\TaskConfiguration.cs",
               "RelativeDocumentMoniker": "FinalTask_v10.Server\\Configurators\\TaskConfiguration.cs",
               "ToolTip": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Configurators\\TaskConfiguration.cs",
               "RelativeToolTip": "FinalTask_v10.Server\\Configurators\\TaskConfiguration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwCMAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-22T20:39:30.472Z",
+              "WhenOpened": "2026-07-01T15:27:24.297Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
+              "Title": "PlanConfiguration.cs",
+              "DocumentMoniker": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Configurators\\PlanConfiguration.cs",
+              "RelativeDocumentMoniker": "FinalTask_v10.Server\\Configurators\\PlanConfiguration.cs",
+              "ToolTip": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Configurators\\PlanConfiguration.cs",
+              "RelativeToolTip": "FinalTask_v10.Server\\Configurators\\PlanConfiguration.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAC4AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T15:27:05.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "EmployeeController.cs",
               "DocumentMoniker": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Controllers\\EmployeeController.cs",
               "RelativeDocumentMoniker": "FinalTask_v10.Server\\Controllers\\EmployeeController.cs",
               "ToolTip": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Controllers\\EmployeeController.cs",
               "RelativeToolTip": "FinalTask_v10.Server\\Controllers\\EmployeeController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-22T20:35:16.378Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 6,
+              "Title": "TaskController.cs",
+              "DocumentMoniker": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Controllers\\TaskController.cs",
+              "RelativeDocumentMoniker": "FinalTask_v10.Server\\Controllers\\TaskController.cs",
+              "ToolTip": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Controllers\\TaskController.cs",
+              "RelativeToolTip": "FinalTask_v10.Server\\Controllers\\TaskController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwD4AAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T19:25:19.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProjectController.cs",
+              "DocumentMoniker": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Controllers\\ProjectController.cs",
+              "RelativeDocumentMoniker": "FinalTask_v10.Server\\Controllers\\ProjectController.cs",
+              "ToolTip": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Controllers\\ProjectController.cs",
+              "RelativeToolTip": "FinalTask_v10.Server\\Controllers\\ProjectController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T19:24:56.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlanController.cs",
+              "DocumentMoniker": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Controllers\\PlanController.cs",
+              "RelativeDocumentMoniker": "FinalTask_v10.Server\\Controllers\\PlanController.cs",
+              "ToolTip": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Controllers\\PlanController.cs",
+              "RelativeToolTip": "FinalTask_v10.Server\\Controllers\\PlanController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAwwEUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T19:23:22.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\appsettings.json",
+              "RelativeDocumentMoniker": "FinalTask_v10.Server\\appsettings.json",
+              "ToolTip": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\appsettings.json",
+              "RelativeToolTip": "FinalTask_v10.Server\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-29T12:04:59.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": ".editorconfig",
               "DocumentMoniker": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\finaltask_v10.client\\.editorconfig",
               "RelativeDocumentMoniker": "finaltask_v10.client\\.editorconfig",
@@ -120,68 +197,24 @@
               "RelativeToolTip": "finaltask_v10.client\\.editorconfig",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-06-22T18:08:23.368Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+              "WhenOpened": "2026-06-22T18:08:23.368Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ProjectManagmentContext.cs",
-              "DocumentMoniker": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\ProjectManagmentContext.cs",
-              "RelativeDocumentMoniker": "FinalTask_v10.Server\\ProjectManagmentContext.cs",
-              "ToolTip": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\ProjectManagmentContext.cs",
-              "RelativeToolTip": "FinalTask_v10.Server\\ProjectManagmentContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-22T16:02:33.486Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "PlanController.cs",
-              "DocumentMoniker": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Controllers\\PlanController.cs",
-              "RelativeDocumentMoniker": "FinalTask_v10.Server\\Controllers\\PlanController.cs",
-              "ToolTip": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Controllers\\PlanController.cs",
-              "RelativeToolTip": "FinalTask_v10.Server\\Controllers\\PlanController.cs",
-              "ViewState": "AgIAAC4AAAAAAAAAAAAowDEAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-22T15:57:48.994Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ProjectController.cs",
-              "DocumentMoniker": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Controllers\\ProjectController.cs",
-              "RelativeDocumentMoniker": "FinalTask_v10.Server\\Controllers\\ProjectController.cs",
-              "ToolTip": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Controllers\\ProjectController.cs",
-              "RelativeToolTip": "FinalTask_v10.Server\\Controllers\\ProjectController.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAgwCIAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T15:14:13.002Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "Selector.vue",
               "DocumentMoniker": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\finaltask_v10.client\\src\\components\\Selector.vue",
               "RelativeDocumentMoniker": "finaltask_v10.client\\src\\components\\Selector.vue",
               "ToolTip": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\finaltask_v10.client\\src\\components\\Selector.vue",
               "RelativeToolTip": "finaltask_v10.client\\src\\components\\Selector.vue",
-              "ViewState": "AgIAAEkCAAAAAAAAAAAAAH0CAAArAAAAAAAAAA==",
+              "ViewState": "AgIAAFMCAAAAAAAAAAAAAFkCAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
               "WhenOpened": "2026-06-19T15:11:08.695Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 13,
               "Title": "Plan.cs",
               "DocumentMoniker": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Schemas\\Plan.cs",
               "RelativeDocumentMoniker": "FinalTask_v10.Server\\Schemas\\Plan.cs",
@@ -189,38 +222,23 @@
               "RelativeToolTip": "FinalTask_v10.Server\\Schemas\\Plan.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-21T20:38:08.389Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-21T20:38:08.389Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "PlanConfiguration.cs",
-              "DocumentMoniker": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Configurators\\PlanConfiguration.cs",
-              "RelativeDocumentMoniker": "FinalTask_v10.Server\\Configurators\\PlanConfiguration.cs",
-              "ToolTip": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Configurators\\PlanConfiguration.cs",
-              "RelativeToolTip": "FinalTask_v10.Server\\Configurators\\PlanConfiguration.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAACAAAAAoAAAAAAAAAA==",
+              "DocumentIndex": 11,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Schemas\\Employee.cs",
+              "RelativeDocumentMoniker": "FinalTask_v10.Server\\Schemas\\Employee.cs",
+              "ToolTip": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Schemas\\Employee.cs",
+              "RelativeToolTip": "FinalTask_v10.Server\\Schemas\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-21T20:38:06.537Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-28T19:13:13.668Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "TaskController.cs",
-              "DocumentMoniker": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Controllers\\TaskController.cs",
-              "RelativeDocumentMoniker": "FinalTask_v10.Server\\Controllers\\TaskController.cs",
-              "ToolTip": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Controllers\\TaskController.cs",
-              "RelativeToolTip": "FinalTask_v10.Server\\Controllers\\TaskController.cs",
-              "ViewState": "AgIAACcAAAAAAAAAAAAIwD4AAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-21T15:40:14.169Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 10,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\appsettings.Development.json",
               "RelativeDocumentMoniker": "FinalTask_v10.Server\\appsettings.Development.json",
@@ -228,12 +246,11 @@
               "RelativeToolTip": "FinalTask_v10.Server\\appsettings.Development.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-06-19T15:51:36.396Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T15:51:36.396Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 16,
               "Title": "App.vue",
               "DocumentMoniker": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\finaltask_v10.client\\src\\App.vue",
               "RelativeDocumentMoniker": "finaltask_v10.client\\src\\App.vue",
@@ -241,12 +258,11 @@
               "RelativeToolTip": "finaltask_v10.client\\src\\App.vue",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
-              "WhenOpened": "2026-06-19T15:11:04.419Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T15:11:04.419Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 15,
               "Title": "Project.cs",
               "DocumentMoniker": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Schemas\\Project.cs",
               "RelativeDocumentMoniker": "FinalTask_v10.Server\\Schemas\\Project.cs",
@@ -254,8 +270,7 @@
               "RelativeToolTip": "FinalTask_v10.Server\\Schemas\\Project.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T15:10:39.267Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T15:10:39.267Z"
             },
             {
               "$type": "Document",
@@ -267,60 +282,31 @@
               "RelativeToolTip": "FinalTask_v10.Server\\Properties\\launchSettings.json",
               "ViewState": "AgIAAAMAAAAAAAAAAADwvxoAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-06-18T17:57:59.47Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-18T17:57:59.47Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 8,
               "Title": "Program.cs",
               "DocumentMoniker": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Program.cs",
               "RelativeDocumentMoniker": "FinalTask_v10.Server\\Program.cs",
               "ToolTip": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Program.cs",
               "RelativeToolTip": "FinalTask_v10.Server\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAsAAABKAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-18T17:04:48.899Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-18T17:04:48.899Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 12,
               "Title": "vite.config.js",
               "DocumentMoniker": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\finaltask_v10.client\\vite.config.js",
               "RelativeDocumentMoniker": "finaltask_v10.client\\vite.config.js",
               "ToolTip": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\finaltask_v10.client\\vite.config.js",
               "RelativeToolTip": "finaltask_v10.client\\vite.config.js",
-              "ViewState": "AgIAACoAAAAAAAAAAAAAAEYAAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAACcAAAAAAAAAAIBJwEYAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-06-18T17:58:10.232Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "WeatherForecastController.cs",
-              "DocumentMoniker": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Controllers\\WeatherForecastController.cs",
-              "RelativeDocumentMoniker": "FinalTask_v10.Server\\Controllers\\WeatherForecastController.cs",
-              "ToolTip": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\Controllers\\WeatherForecastController.cs",
-              "RelativeToolTip": "FinalTask_v10.Server\\Controllers\\WeatherForecastController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-18T17:05:15.786Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "WeatherForecast.cs",
-              "DocumentMoniker": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\WeatherForecast.cs",
-              "RelativeDocumentMoniker": "FinalTask_v10.Server\\WeatherForecast.cs",
-              "ToolTip": "E:\\University\\3_course\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F\\FinalTask_v10\\FinalTask_v10.Server\\WeatherForecast.cs",
-              "RelativeToolTip": "FinalTask_v10.Server\\WeatherForecast.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-18T17:05:13.628Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-18T17:58:10.232Z"
             }
           ]
         }

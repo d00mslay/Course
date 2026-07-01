@@ -1,4 +1,5 @@
 using Microsoft.EntityFrameworkCore;
+using System.Text;
 namespace FinalTask_v10.Server
 {
     public class Program
@@ -7,6 +8,7 @@ namespace FinalTask_v10.Server
         public static void Main(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
+
             var connectionString = builder.Configuration.GetConnectionString("ProjectManagmentContext") ?? throw new InvalidOperationException("Connection string 'ProjectManagmentContext' not found.");
 
             builder.Services.AddDbContext<ProjectManagmentContext>(options => options.UseNpgsql(connectionString));

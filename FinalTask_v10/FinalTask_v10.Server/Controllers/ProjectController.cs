@@ -40,7 +40,7 @@ namespace FinalTask_v10.Server.Controllers
         {
             Project? project = await _context.Projects.SingleOrDefaultAsync(x => x.Code == code);
             if (project == null)
-                return NotFound();
+                return NotFound(new { message = "Project not found!" });
             else
             {
                 _context.Projects.Remove(project);
@@ -52,7 +52,7 @@ namespace FinalTask_v10.Server.Controllers
         public async Task<IActionResult> UpdateProject([FromQuery] string code, [FromQuery] string newTitle, [FromQuery] bool newStatus)
         {
             Project? project = await _context.Projects.SingleOrDefaultAsync(x => x.Code == code);
-            if (project == null) return NotFound();
+            if (project == null) return NotFound(new { message = "Project not found!" });
             else
             {
                 project.Title = newTitle;

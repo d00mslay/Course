@@ -19,6 +19,10 @@ namespace FinalTask_v10.Server.Configurators
                 .HasMaxLength(40)
                 .HasColumnName("fio");
 
+            builder.Property(e => e.Password)
+                .HasMaxLength(64)
+                .HasColumnName("password");
+
             builder.ToTable(t => t.HasCheckConstraint("CK_Employee_Id", "id > 0"));
         }
     }

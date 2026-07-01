@@ -323,13 +323,14 @@
                         title: project.title,
                         isActive: project.isActive
                     });
-                    console.log(`Project?${params.toString()}`);
+                  
                     const response = await fetch(`Project?${params.toString()}`, {
                         method: "POST"
                     });
 
                     if (!response.ok) {
-                        alert("Проект с таким кодом уже существует");
+                        const data = await response.json();
+                        throw new Error(`Причина: ${data.message}`);
                     }
                     else {
                         const { newcode } = await response.json();
@@ -339,8 +340,7 @@
                     }
 
                 } catch (err) {
-                    console.error('Ошибка загрузки проектов:', err.message);
-                    this.error = err.message;
+                    console.error("Ошибка обращения!", err.message);
                 }
                 finally {
                     this.hideForm(this.hideProjectForm);
@@ -361,7 +361,10 @@
                         method: "PUT"
                     });
 
-                    if (!response.ok) alert("Проект не найден");
+                    if (!response.ok) {
+                        const data = await response.json();
+                        throw new Error(`Причина: ${data.message}`);
+                    }
                     else {
                         updatedProject.isActive = (updatedProject.isActive === true ? "Активный" : "Не активный");
                         this.curProject = updatedProject;
@@ -369,7 +372,7 @@
                         this.getProjects();
                     }
                 } catch (err) {
-                    console.error('Ошибка изменения проекта:', err.message);
+                    console.error("Ошибка обращения!", err.message);
                     this.error = err.message;
                 }
             },
@@ -383,15 +386,18 @@
                     const response = await fetch(`Project?${params.toString()}`, {
                         method: "DELETE"
                     });
-                    if (!response.ok) alert("Проект не найден");
+                    if (!response.ok) {
+                        const data = await response.json();
+                        throw new Error(`Причина: ${data.message}`);
+                    }
                     else {
                         this.curProject = { code: "", title: "", isActive: false };
                         this.updatedProject = { code: "", title: "", isActive: false };
                         this.getProjects();
-                        console.error('Проект удалён');
+                        console.log('Проект удалён');
                     }
                 } catch (err) {
-                    console.error('Ошибка удаления проекта:', err.message);
+                    console.error("Ошибка обращения!", err.message);
                     this.error = err.message;
                 }
 
@@ -408,13 +414,16 @@
                     const response = await fetch(`Task?${param.toString()}`, {
                         method: "PUT"
                     });
-                    if (!response.ok) alert("Задача не найдена");
+                    if (!response.ok) {
+                        const data = await response.json();
+                        throw new Error(`Причина: ${data.message}`);
+                    }
                     else {
                         this.curTask = updatedTask;
                         this.getTasks(this.curProject);
                     }
                 } catch (err) {
-                    console.error('Ошибка изменения задачи:', err.message);
+                    console.error("Ошибка обращения!", err.message);
                 }
             },
             async getTasks(project) {
@@ -426,13 +435,16 @@
                     const response = await fetch(`Task?${params.toString()}`, {
                         method: "GET"
                     });
-                    if (!response.ok) alert("Проект не найден");
+                    if (!response.ok) {
+                        const data = await response.json();
+                        throw new Error(`Причина: ${data.message}`);
+                    }
                     else {
                         const data = await response.json();
                         this.tasks = data;
                     }
                 } catch (err) {
-                    console.log("Ошибка загрузки задач");
+                    console.error("Ошибка обращения!", err.message);
                 }
             },
             selectTask(task) {
@@ -452,14 +464,18 @@
                     const response = await fetch(`Task?${param.toString()}`, {
                         method: "DELETE"
                     });
-                    if (!response.ok) alert("Задача не найдена");
+                    if (!response.ok) {
+                        const data = await response.json();
+                        throw new Error(`Причина: ${data.message}`);
+                    }
                     else {
                         alert("Задача удалена");
                         this.getTasks(this.curProject);
                         this.curTask = { id: "", title: "", isActive: false };
+                        this.getPlans();
                     }
                 } catch (err) {
-                    console.log("Ошибка удаления задачи", err.message);
+                    console.error("Ошибка обращения!", err.message);
                 }
             },
             async addTask(newTask) {
@@ -474,7 +490,10 @@
                     const response = await fetch(`Task?${params.toString()}`, {
                         method: "POST"
                     });
-                    if (!response.ok) console.log("Ошибка добавления задачи");
+                    if (!response.ok) {
+                        const data = await response.json();
+                        throw new Error(`Причина: ${data.message}`);
+                    }
                     else {
                         const { newid } = await response.json();
                         console.log("Успешно добавлен");
@@ -482,7 +501,7 @@
                         this.getTasks(this.curProject);
                     }
                 } catch (err) {
-                    console.log("Ошибка добавления задачи:", err.message);
+                    console.error("Ошибка обращения!", err.message);
                 } finally {
 
                     this.hideForm(this.hideTaskForm);
@@ -491,13 +510,16 @@
             async getTaskById(id) {
                 try {
                     const response = await fetch(`Task/GetTaskById?taskId=${id}`);
-                    if (!response.ok) alert("Задача не найдена");
+                    if (!response.ok) {
+                        const data = await response.json();
+                        throw new Error(`Причина: ${data.message}`);
+                    }
                     else {
                         const data = await response.json();
                         return data.isActive;
                     }
                 } catch (err) {
-                    console.log("Ошибка:", err.message);
+                    console.error("Ошибка обращения!", err.message);
                     return false;
                 }
             },
@@ -511,15 +533,15 @@
                     //const text = await response.text();
                     //console.log("Текст ответа:", text);
                     if (!response.ok) {
-                        throw new Error(`HTTP error! status: ${response.status}`);
+                        const data = await response.json();
+                        throw new Error(`Причина: ${data.message}`);
                     }
 
                     const data = await response.json();
 
                     this.projects = data;
                 } catch (err) {
-                    this.error = err.message;
-                    console.error('Ошибка загрузки проектов:', err);
+                    console.error("Ошибка обращения!", err.message);
                 } finally {
                     this.loading = false;
                 }
@@ -547,18 +569,23 @@
                 }
                 try {
                     const response = await fetch(`Plan?${params.toString()}`);
-                    if (!response.ok) console.log("Ошибка получения планов");
+                    if (!response.ok) {
+                        const data = await response.json();
+                        throw new Error(`Причина: ${data.message}`);
+                    }
                     else {
                         const data = await response.json();
                         this.plans = data;
                     }
                 } catch (err) {
-                    console.log("Ошибка:", err.message);
+                    console.error("Ошибка обращения!", err.message);
 
                 }
             },
             async addPlan(newPlan) {
                 if (!Number.isInteger(Number(newPlan.timeAmount))) return;
+                if (this.hourCount + newPlan.timeAmount > 24)
+                { alert("Общее время за сегодня превышает 24 часа"); return; }
                 const params = new URLSearchParams({
                     taskId: this.curTask.id,
                     employeeId: this.authorId,
@@ -570,7 +597,10 @@
                     const response = await fetch(`Plan?${params.toString()}`, {
                         method: "POST"
                     });
-                    if (!response.ok) alert("Ошибка добавления");
+                    if (!response.ok) {
+                        const data = await response.json();
+                        throw new Error(`Причина: ${data.message}`);
+                    }
                     else {
                         alert("Успешно добавлен");
                         this.isFixedAuthor = true;
@@ -579,7 +609,7 @@
                         newPlan = { id: "", taskId: "", timeAmount: 1, description: "" };
                     }
                 } catch (err) {
-                    console.log("Ошибка:", err.message);
+                    console.error("Ошибка обращения!", err.message);
                 } finally {
 
                     this.hideForm(this.hidePlanForm);
@@ -594,15 +624,19 @@
                     const response = await fetch(`Plan?${param.toString()}`, {
                         method: "DELETE"
                     });
-                    if (!response.ok) alert("План не найден");
+                    if (!response.ok) {
+                        const data = await response.json();
+                        throw new Error(`Причина: ${data.message}`);
+                    }
                     else {
                         alert("План удален");
+                        this.getEmployeeHours();
                         this.getPlans();
                         this.curPlan = { id: "", taskId: "", timeAmount: 1, description: "" };
                         this.updated = { id: "", taskId: "", timeAmount: 1, description: "" };
                     }
                 } catch (err) {
-                    console.log("Ошибка удаления задачи", err.message);
+                    console.error("Ошибка обращения!", err.message);
                 }
             },
             async updatePlan(updatedPlan) {
@@ -618,31 +652,37 @@
                     const response = await fetch(`Plan?${param.toString()}`, {
                         method: "PUT"
                     });
-                    if (!response.ok) alert("План не найден");
+                    if (!response.ok) {
+                        const data = await response.json();
+                        throw new Error(`Причина: ${data.message}`);
+                    }
                     else {
                         this.curPlan = updatedPlan;
                         this.getPlans();
                     }
                 } catch (err) {
-                    console.error('Ошибка изменения задачи:', err.message);
+                    console.error("Ошибка обращения!", err.message);
                 }
             },
             async getEmployeeHours() {
+                if (this.authorId == "") return;
                 const params = new URLSearchParams({
                     id: this.authorId,
                     completionDate: (new Date()).toISOString().split('T')[0]
                 });
-                console.log(`Employee?${params.toString()}`);
                 try {
                     const response = await fetch(`Employee?${params.toString()}`);
-                    if (!response.ok) alert("Сотрудник не найден");
+                    const data = await response.json();
+                    if (!response.ok) {
+                        throw new Error(`Причина: ${data.message}`);
+                    }
                     else {
-                        const  data  = await response.json();
+                        
                         this.hourCount = data.total;
                         this.isFixedAuthor = true;
                     }
                 } catch (err) {
-                    alert("Ошибка");
+                    console.error("Ошибка обращения!", err.message);
                 }
             }
         },

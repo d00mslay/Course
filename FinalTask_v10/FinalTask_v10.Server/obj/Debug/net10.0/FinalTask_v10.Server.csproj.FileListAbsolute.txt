@@ -126,3 +126,4 @@ E:\University\3_course\Практики\Производственная\FinalTa
 E:\University\3_course\Практики\Производственная\FinalTask_v10\FinalTask_v10.Server\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 E:\University\3_course\Практики\Производственная\FinalTask_v10\FinalTask_v10.Server\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 E:\University\3_course\Практики\Производственная\FinalTask_v10\FinalTask_v10.Server\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\University\3_course\Практики\Производственная\FinalTask_v10\FinalTask_v10.Server\obj\Debug\net10.0\FinalTask_v10.Server.sourcelink.json

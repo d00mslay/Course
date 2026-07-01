@@ -37,6 +37,16 @@ namespace FinalTask_v10.Server.Configurators
                 .HasDefaultValue("Нет описания")
                 .HasColumnName("description");
 
+            builder.HasOne(plan => plan.Task)
+                .WithMany(task => task.Plans)
+                .HasForeignKey(plan => plan.TaskId)
+                .OnDelete(DeleteBehavior.Cascade);
+
+            builder.HasOne(plan => plan.Employee)
+                .WithMany(emp => emp.Plans)
+                .HasForeignKey(plan => plan.EmployeeId)
+                .OnDelete(DeleteBehavior.Cascade);
+
             builder.ToTable(t => t.HasCheckConstraint("CK_Plan_Timeamount", "timeamount > 0 and timeamount <= 24"));
 
         }

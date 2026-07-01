@@ -29,7 +29,7 @@ namespace FinalTask_v10.Server.Controllers
         public async Task<IActionResult> GetTaskById([FromQuery] int taskId)
         {
             Schemas.Task? t = await _context.Tasks.FirstOrDefaultAsync(t => t.Id == taskId);
-            if (t == null) return NotFound();
+            if (t == null) return NotFound(new { message = "Task not found!" });
             return Ok(t);
         }
 
@@ -49,7 +49,7 @@ namespace FinalTask_v10.Server.Controllers
         public async Task<IActionResult> UpdateTask([FromQuery] int id, [FromQuery] string newTitle, [FromQuery] bool isActive)
         {
             Schemas.Task? task = await _context.Tasks.FirstOrDefaultAsync(t => t.Id == id);
-            if (task == null) return NotFound();
+            if (task == null) return NotFound(new { message = "Task not found!" });
             task.Title = newTitle;
             task.IsActive = isActive;
             await _context.SaveChangesAsync();
@@ -60,7 +60,7 @@ namespace FinalTask_v10.Server.Controllers
         public async Task<IActionResult> UpdateTask([FromQuery] int id)
         {
             Schemas.Task? task = await _context.Tasks.FirstOrDefaultAsync(t => t.Id == id);
-            if (task == null) return NotFound();
+            if (task == null) return NotFound(new { message = "Task not found!" });
             _context.Tasks.Remove(task);
             await _context.SaveChangesAsync();
             return Ok();

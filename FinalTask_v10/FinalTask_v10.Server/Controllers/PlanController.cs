@@ -47,15 +47,15 @@ namespace FinalTask_v10.Server.Controllers
         {
             Schemas.Task? task = await _context.Tasks.FirstOrDefaultAsync(t => t.Id == taskId);
 
-            if (task == null) return NotFound();
+            if (task == null) return NotFound(new { message = "Task with this id is not found!" });
 
             Employee? emp = await _context.Employees.FirstOrDefaultAsync(e => e.Id == employeeId);
-            if (emp == null) return NotFound();
+            if (emp == null) return NotFound(new { message = "Employee with this id is not found!" });
 
             DateOnly dt;
-            if (!DateOnly.TryParse(completionDate, out dt)) return BadRequest();
+            if (!DateOnly.TryParse(completionDate, out dt)) return BadRequest("Wrong date format!");
 
-            if (timeAmount < 1 || timeAmount > 24) return BadRequest();
+            if (timeAmount < 1 || timeAmount > 24) return BadRequest(new { message = "Wrong time amount" });
 
             var plan = new Plan {
                 TaskId = taskId,
@@ -73,7 +73,7 @@ namespace FinalTask_v10.Server.Controllers
         public async Task<IActionResult> DeletePlan([FromQuery] int id)
         {
             Plan? plan = await _context.Plans.SingleOrDefaultAsync(p => p.Id == id);
-            if (plan == null) return NotFound();
+            if (plan == null) return NotFound(new { message = "Plan not found!" });
             _context.Plans.Remove(plan);
             await _context.SaveChangesAsync();
             return Ok();
@@ -84,7 +84,13 @@ namespace FinalTask_v10.Server.Controllers
             [FromQuery] int taskId, [FromQuery] short newTimeAmount, [FromQuery] string newDescription)
         {
             Plan? plan = _context.Plans.SingleOrDefault(p => p.Id == id);
-            if (plan == null) return NotFound();
+            if (plan == null) return NotFound(new { message = "Plan not found!" });
+
+            short prevTime = (short) await _context.Plans
+                .Where(p => p.EmployeeId == plan.EmployeeId && p.CompletionDate == plan.CompletionDate)
+                .SumAsync(p => p.TimeAmount);
+            if (prevTime - plan.TimeAmount + newTimeAmount > 24) return BadRequest(new { message = "New time amount will be over 24 hours"});
+                
             plan.TaskId = taskId;
             plan.TimeAmount = newTimeAmount;
             plan.Description = newDescription;
