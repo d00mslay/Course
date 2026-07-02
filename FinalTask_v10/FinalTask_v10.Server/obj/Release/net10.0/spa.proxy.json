@@ -1,0 +1,10 @@
+{
+"SpaProxyServer": {
+"ServerUrl": "https://localhost:55210",
+"RedirectUrl": "",
+"LaunchCommand": "npm run dev",
+"WorkingDirectory": "E:\\University\\3_course\\Практики\\Производственная\\FinalTask_v10\\FinalTask_v10.Server\\..\\finaltask_v10.client",
+"MaxTimeoutInSeconds": "120",
+"KeepRunning": "false"
+}
+}

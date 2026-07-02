@@ -9,7 +9,7 @@ namespace FinalTask_v10.Server
         {
             var builder = WebApplication.CreateBuilder(args);
 
-            var connectionString = builder.Configuration.GetConnectionString("ProjectManagmentContext") ?? throw new InvalidOperationException("Connection string 'ProjectManagmentContext' not found.");
+            var connectionString = builder.Configuration.GetConnectionString("GlobalProjectManagmentContext") ?? throw new InvalidOperationException("Connection string 'ProjectManagmentContext' not found.");
 
             builder.Services.AddDbContext<ProjectManagmentContext>(options => options.UseNpgsql(connectionString));
 

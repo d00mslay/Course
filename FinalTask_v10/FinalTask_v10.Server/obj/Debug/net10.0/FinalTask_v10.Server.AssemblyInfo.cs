@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FinalTask_v10.Server")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d6cd246f4f10170e4a62fe3edfe82e6a25102b9c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+74e21a5f483f03c9953ce553f3fa9759d01d78c6")]
 [assembly: System.Reflection.AssemblyProductAttribute("FinalTask_v10.Server")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FinalTask_v10.Server")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

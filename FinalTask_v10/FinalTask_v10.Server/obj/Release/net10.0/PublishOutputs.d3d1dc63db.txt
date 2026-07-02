@@ -1,0 +1,17 @@
+E:\University\3_course\Практики\Производственная\FinalTask_v10\FinalTask_v10.Server\bin\Release\net10.0\publish\FinalTask_v10.Server.exe
+E:\University\3_course\Практики\Производственная\FinalTask_v10\FinalTask_v10.Server\bin\Release\net10.0\publish\appsettings.Development.json
+E:\University\3_course\Практики\Производственная\FinalTask_v10\FinalTask_v10.Server\bin\Release\net10.0\publish\appsettings.json
+E:\University\3_course\Практики\Производственная\FinalTask_v10\FinalTask_v10.Server\bin\Release\net10.0\publish\FinalTask_v10.Server.dll
+E:\University\3_course\Практики\Производственная\FinalTask_v10\FinalTask_v10.Server\bin\Release\net10.0\publish\FinalTask_v10.Server.runtimeconfig.json
+E:\University\3_course\Практики\Производственная\FinalTask_v10\FinalTask_v10.Server\bin\Release\net10.0\publish\FinalTask_v10.Server.pdb
+E:\University\3_course\Практики\Производственная\FinalTask_v10\FinalTask_v10.Server\bin\Release\net10.0\publish\Microsoft.AspNetCore.SpaProxy.dll
+E:\University\3_course\Практики\Производственная\FinalTask_v10\FinalTask_v10.Server\bin\Release\net10.0\publish\Microsoft.EntityFrameworkCore.dll
+E:\University\3_course\Практики\Производственная\FinalTask_v10\FinalTask_v10.Server\bin\Release\net10.0\publish\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\University\3_course\Практики\Производственная\FinalTask_v10\FinalTask_v10.Server\bin\Release\net10.0\publish\Microsoft.EntityFrameworkCore.Relational.dll
+E:\University\3_course\Практики\Производственная\FinalTask_v10\FinalTask_v10.Server\bin\Release\net10.0\publish\Microsoft.OpenApi.dll
+E:\University\3_course\Практики\Производственная\FinalTask_v10\FinalTask_v10.Server\bin\Release\net10.0\publish\Npgsql.dll
+E:\University\3_course\Практики\Производственная\FinalTask_v10\FinalTask_v10.Server\bin\Release\net10.0\publish\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+E:\University\3_course\Практики\Производственная\FinalTask_v10\FinalTask_v10.Server\bin\Release\net10.0\publish\Swashbuckle.AspNetCore.Swagger.dll
+E:\University\3_course\Практики\Производственная\FinalTask_v10\FinalTask_v10.Server\bin\Release\net10.0\publish\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\University\3_course\Практики\Производственная\FinalTask_v10\FinalTask_v10.Server\bin\Release\net10.0\publish\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\University\3_course\Практики\Производственная\FinalTask_v10\FinalTask_v10.Server\bin\Release\net10.0\publish\FinalTask_v10.Server.deps.json
